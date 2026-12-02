@@ -13,7 +13,7 @@ FIFA 22 Complete Player Dataset (players_22.csv, about 19,200 players, 110 colum
 <Ruth> Inputs of the deployed model: age, overall, potential, position group, international reputation, skill moves, league level. Target: log_value (log of value_eur). Dropped to avoid leakage or identification: wage_eur, release_clause_eur, names, ids, URLs, date of birth, text columns.
 
 ## Performance on test data
-<Jackson> Test set: 20% of players (random_state=42). Test RMSE (log): <number>. Test MAE (log): <number>. Test R2: <number>. Typical error in euros: <number>. Best alternative models and their scores: <numbers from Tasks 3.1, 3.2, 6, 8>.
+Test set: 20% of players (random_state=42). Test RMSE (log): <number>. Test MAE (log): <number>. Test R2: <number>. Typical error in euros: <number>. Best alternative models and their scores: <numbers from Tasks 3.1, 3.2, 6, 8>.
 
 ## Fairness check results
 Mean absolute error by league level and by position group (outputs/fairness.csv). Largest gap: <group> with <MAE> against <group> with <MAE>, a ratio of <x>. Groups with very few test rows are unreliable: <list>.
@@ -25,4 +25,4 @@ Mean absolute error by league level and by position group (outputs/fairness.csv)
 <Ruth> Anyone who would use it as the only basis for a transfer fee, a salary or a contract decision; anyone using it for real Kenyan Premier League valuations without recalibrating on local data; anyone using it to judge or rank an individual player's worth as a person.
 
 ## Testing before release
-<Jackson> Test set used: the 20% hold-out set (random_state=42), plus the three rows in tests/smoke_test.py. Scores the model must reach before release: R2 of at least <number> and typical error below <number> euros, and the smoke test must print SMOKE TEST PASSED. Who pilots the app first: <for example the Simba United head scout and two assistant scouts>, who compare its estimates with their own for <number> players and report any large differences.
+Test set used: the 20% hold-out set (random_state=42), plus the three rows in tests/smoke_test.py. Scores the model must reach before release: R2 of at least <number> and typical error below <number> euros, and the smoke test must print SMOKE TEST PASSED. Who pilots the app first: <for example the Simba United head scout and two assistant scouts>, who compare its estimates with their own for <number> players and report any large differences.
