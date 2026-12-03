@@ -1,0 +1,5 @@
+,MAE,RMSE,R2
+Linear (all features),0.1626,0.2258,0.9656
+Polynomial degree 3 (age only),0.8659,1.1492,0.1078
+Ridge alpha=0.01,0.1626,0.2258,0.9656
+Lasso alpha=0.01,0.1599,0.2288,0.9646

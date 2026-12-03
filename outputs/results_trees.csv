@@ -1,0 +1,4 @@
+model,accuracy,f1
+Decision tree (depth 3),0.769,0.193
+Random forest (bagging),0.773,0.233
+Gradient boosting,0.779,0.235
