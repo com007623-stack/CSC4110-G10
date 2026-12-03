@@ -4,7 +4,7 @@ Group G10, CSC 4110 Machine Learning, Kibabii University.
 We built a player-value estimator (regression) and a preferred-foot classifier for the fictional Simba United FC, using the public FIFA 22 database.
 
 ## Public app
-https://csc4110-g10-w6ehf3snesmcnyixkatsgm.streamlit.app/
+https://csc4110-g10-j89wu2rn3eqirbrfs9mvl9.streamlit.app/
 
 ## What the app does (for a club scout)
 The app gives scouts a quick estimate of a player’s market value. Enter details such as age, overall rating, potential, position, skill moves and league level, then select **Predict** to see the estimated value in euros and Kenyan shillings. Use the estimate as a starting point for discussion, not as a final transfer price: the model is based on FIFA 22 video-game ratings, so it may differ from real scouting assessments and Kenyan Premier League values.
