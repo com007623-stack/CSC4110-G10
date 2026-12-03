@@ -7,7 +7,7 @@ Estimate a football player's market value in euros (regression on log_value) so 
 Club scouts and the technical bench of Simba United FC (a fictional Kenyan Premier League club). The estimate supports a scout's judgement; it does not replace it.
 
 ## Data source and licence
-FIFA 22 Complete Player Dataset (players_22.csv, about 19,200 players, 110 columns), owner Stefano Leone, Kaggle, link: <paste link>. Licence: <paste exact licence from the Kaggle page>. Downloaded on <date>. **The ratings come from a video game, not from real scouting.**
+FIFA 22 Complete Player Dataset (players_22.csv, about 19,200 players, 110 columns), owner Stefano Leone, Kaggle, link: https://www.kaggle.com/datasets/stefanoleone992/fifa-22-complete-player-dataset. Licence: CCO: Public Domain. Downloaded on 11/24/2026. **The ratings come from a video game, not from real scouting.**
 
 ## Features used
 Inputs of the deployed model: age, overall, potential, position group, international reputation, skill moves, league level. Target: log_value (log of value_eur). Dropped to avoid leakage or identification: wage_eur, release_clause_eur, names, ids, URLs, date of birth, text columns.
